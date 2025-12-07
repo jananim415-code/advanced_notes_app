@@ -1,0 +1,85 @@
+:root{
+    --bg-dark:#07110f;
+    --panel:#0f1a16;
+    --muted:#9fcfb8;
+    --accent:#00ff85;
+    --glass: rgba(255,255,255,0.03);
+    --card-radius:12px;
+  }
+  
+  /* base */
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto;
+    background:linear-gradient(180deg,var(--bg-dark),#071a14);
+    color:#e6fff5;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+  
+  /* header */
+  header{padding:18px 0 8px}
+  .topbar{display:flex;justify-content:space-between;align-items:center;width:90%;max-width:1100px;margin:0 auto}
+  .brand{font-weight:700}
+  .subtitle{width:90%;max-width:1100px;margin:6px auto 14px;color:var(--muted);font-size:14px}
+  
+  /* container */
+  .container{width:90%;max-width:1100px;margin:0 auto;padding-bottom:40px}
+  .section-title{margin:18px 0 8px;color:var(--accent)}
+  
+  /* controls */
+  .controls-row{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+  .search{flex:1;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+  .control-right select{padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit}
+  .top-actions{display:flex;gap:8px}
+  .mini{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:8px 12px;border-radius:8px;cursor:pointer}
+  .mini:hover{color:var(--accent)}
+  
+  /* card */
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--card-radius);padding:14px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 8px 28px rgba(0,0,0,0.6)}
+  
+  /* input area */
+  .note-input .input-row{display:flex;gap:16px;align-items:flex-start}
+  textarea#noteText{flex:1;min-height:120px;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);color:inherit;resize:vertical}
+  .meta-col{min-width:200px;display:flex;flex-direction:column;gap:10px}
+  .meta-col select{padding:8px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04)}
+  .buttons-col{display:flex;flex-direction:column;gap:8px}
+  .btn{background:linear-gradient(90deg,var(--accent),#00d3a8);color:#02110f;border:none;padding:10px;border-radius:10px;cursor:pointer;font-weight:600}
+  .btn.danger{background:#ff4d4d;color:#fff}
+  .btn.small{padding:8px 10px;font-size:14px}
+  .autosave-note{font-size:12px;color:var(--muted);margin-top:8px}
+  
+  /* grid */
+  .notes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
+  .note-card{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.03);position:relative;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+  .note-card p{white-space:pre-wrap;line-height:1.5;color:#dfffe9}
+  .card-meta{display:flex;gap:8px;align-items:center;margin-top:10px}
+  .btns-inline{display:flex;gap:8px;margin-left:auto}
+  .pin{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:6px;border-radius:8px;color:var(--muted);cursor:pointer}
+  
+  /* tag color bars */
+  .note-card.green{border-left:6px solid #00ff85}
+  .note-card.yellow{border-left:6px solid #ffea7a}
+  .note-card.red{border-left:6px solid #ff7a7a}
+  
+  /* modal/dialogs */
+  .modal-backdrop{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:200}
+  .modal{width:90%;max-width:540px;padding:16px;border-radius:12px}
+  .modal textarea{width:100%;height:120px;padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit}
+  .modal .modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+  
+  /* toast */
+  .toast{position:fixed;right:20px;bottom:20px;background:#02110f;color:var(--accent);padding:10px 14px;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,0.6);z-index:300}
+  .hidden{display:none}
+  
+  /* footer */
+  footer{text-align:center;padding:20px;color:var(--muted);font-size:13px}
+  
+  /* responsive */
+  @media (max-width:820px){
+    .note-input .input-row{flex-direction:column}
+    .meta-col{min-width:unset;width:100%}
+  }
+  
